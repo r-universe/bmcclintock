@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/bmcclintock/bmcclintock.r-universe.dev
 	branch = HEAD
+[submodule "langevinSSM"]
+	path = langevinSSM
+	url = https://github.com/bmcclintock/langevinSSM
 [submodule "momentuHMM"]
 	path = momentuHMM
 	url = https://github.com/bmcclintock/momentuHMM
@@ -9,3 +12,6 @@
 [submodule "multimark"]
 	path = multimark
 	url = https://github.com/bmcclintock/multimark
+[submodule "pathroutr"]
+	path = pathroutr
+	url = https://github.com/jmlondon/pathroutr
